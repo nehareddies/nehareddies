@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.svg" width="100%" alt="Nehaaa's enchanted profile"></p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="nehareddies's enchanted profile"></p>
 
 <p align="center">
 <b>Curious developer · Weaver of little web spells · Open source dreamer</b>
@@ -20,7 +20,7 @@ By day I tame bugs. By night I brew side projects under a very patient moon.<br>
 
 <p align="center">
 <img src="https://img.shields.io/badge/JavaScript-5b3fa8?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
-<img src="https://img.shields.io/badge/TypeScript-8a4bb8?style=for-the-badge&logo=typescript&logoColor=white" alt="C">
+<img src="https://img.shields.io/badge/TypeScript-8a4bb8?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
 <img src="https://img.shields.io/badge/React-b5548f?style=for-the-badge&logo=react&logoColor=white" alt="React">
 <img src="https://img.shields.io/badge/Next.js-3f6fb5?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
 <img src="https://img.shields.io/badge/Node.js-2f8f8a?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
