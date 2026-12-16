@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.svg" width="100%" alt="nehareddies's enchanted profile"></p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="Nehaaa's enchanted profile"></p>
 
 <p align="center">
 <b>Curious developer · Weaver of little web spells · Open source dreamer</b>
@@ -9,7 +9,7 @@
 <p align="center">
 Hello, traveller! I am a developer who loves turning ideas into things people can use.<br>
 By day I tame bugs. By night I brew side projects under a very patient moon.<br>
-✨ Fun fact: replace this line with something only you would say.
+✨ Fun fact: I believe every bug is just a shy little creature waiting to be understood.
 </p>
 
 <p align="center"><img src="assets/h-story.svg" width="100%" alt="the story so far"></p>
@@ -25,10 +25,12 @@ By day I tame bugs. By night I brew side projects under a very patient moon.<br>
 <img src="https://img.shields.io/badge/Next.js-3f6fb5?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
 <img src="https://img.shields.io/badge/Node.js-2f8f8a?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
 <img src="https://img.shields.io/badge/Python-5b3fa8?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/HTML5-8a4bb8?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS-b5548f?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
-<img src="https://img.shields.io/badge/Git-3f6fb5?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/GitHub-2f8f8a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+<img src="https://img.shields.io/badge/C-8a4bb8?style=for-the-badge&logo=c&logoColor=white" alt="C">
+<img src="https://img.shields.io/badge/Bootstrap-b5548f?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
+<img src="https://img.shields.io/badge/HTML5-3f6fb5?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS-2f8f8a?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
+<img src="https://img.shields.io/badge/Git-5b3fa8?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/GitHub-8a4bb8?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </p>
 
 <p align="center"><img src="assets/h-stats.svg" width="100%" alt="stardust collected"></p>
