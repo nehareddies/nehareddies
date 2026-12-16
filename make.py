@@ -16,7 +16,7 @@ STORY   = [("Chapter V", "now: conjuring my latest project"),
            ("Chapter III", "shipped my first real app"),
            ("Chapter II", "tamed my first bug dragon"),
            ("Chapter I", "once upon a time: Hello, World")]
-SKILLS  = ["JavaScript", "TypeScript", "React", "Next.js", "Node.js", "Python", "C", "Bootstrap", "HTML5", "CSS", "Git", "GitHub"]
+SKILLS  = ["JavaScript", "TypeScript", "React", "Next.js", "Python", "C", "Bootstrap", "HTML5", "CSS", "Git", "GitHub"]
 SOCIALS = {"LinkedIn": "", "Instagram": "", "Email": "", "Portfolio": ""}   # full links; Email = address
 PROJECTS = []  # e.g. [("repo-name", "One line about it")]
 PHOTO   = "photo.jpg"  # optional: upload a photo with this name
