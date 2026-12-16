@@ -6,17 +6,17 @@ from xml.sax.saxutils import escape
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 # ================= SETTINGS =================
-NAME    = ""   # blank = your GitHub username
+NAME    = "Nehaaa"
 TAGLINE = "Curious developer · Weaver of little web spells · Open source dreamer"
 ABOUT   = ["Hello, traveller! I am a developer who loves turning ideas into things people can use.",
            "By day I tame bugs. By night I brew side projects under a very patient moon.",
-           "✨ Fun fact: replace this line with something only you would say."]
+           "✨ Fun fact: I believe every bug is just a shy little creature waiting to be understood."]
 STORY   = [("Chapter V", "now: conjuring my latest project"),
            ("Chapter IV", "learned a brand new kind of magic"),
            ("Chapter III", "shipped my first real app"),
            ("Chapter II", "tamed my first bug dragon"),
            ("Chapter I", "once upon a time: Hello, World")]
-SKILLS  = ["JavaScript", "TypeScript", "React", "Next.js", "Node.js", "Python", "HTML5", "CSS", "Git", "GitHub"]
+SKILLS  = ["JavaScript", "TypeScript", "React", "Next.js", "Node.js", "Python", "C", "Bootstrap", "HTML5", "CSS", "Git", "GitHub"]
 SOCIALS = {"LinkedIn": "", "Instagram": "", "Email": "", "Portfolio": ""}   # full links; Email = address
 PROJECTS = []  # e.g. [("repo-name", "One line about it")]
 PHOTO   = "photo.jpg"  # optional: upload a photo with this name
@@ -55,7 +55,7 @@ def name_art(s, cy, maxw=620):
     l, t, r, b = font.getbbox(s)
     m = Image.new("L", (r-l, b-t))
     ImageDraw.Draw(m).text((-l, -t), s, font=font, fill=255)
-    step = min(maxw/m.width, 5.5)
+    step = min(maxw/m.width, 4.4)
     return f'<g filter="url(#glow)">{dust(m, (W-m.width*step)/2, cy-m.height*step/2, step)}</g>'
 
 def forest(base, layers=(("#23124a", 16, 52), ("#0d0826", 0, 36))):
@@ -100,8 +100,8 @@ def hero():
     scene = (css + aurora + moon + hills + forest(392) + water
              + '<path d="M0 408Q140 385 330 408Z M560 408Q720 378 900 400V408Z" fill="#100a2b"/>'
              + cottage(150, 402, .9, "#ff6fae") + cottage(232, 405, .6, "#9d7bff") + cottage(668, 400, .75, "#4fd6c8")
-             + lantern_tree() + name_art(NAME, 225)
-             + text(450, 285, "✦ welcome to my enchanted corner ✦", 18, "#ffc6ec", 'text-anchor="middle" font-style="italic"')
+             + lantern_tree() + name_art(NAME, 228)
+             + text(450, 305, "✦ welcome to my enchanted corner ✦", 18, "#ffc6ec", 'text-anchor="middle" font-style="italic"')
              + fairy("M-60 90C150 0 300 180 480 70S760 20 980 120", 15)
              + fairy("M960 330C760 250 620 380 430 320S150 240 -70 310", 19, "#ffc6ec"))
     return svg(460, scene, 22)
