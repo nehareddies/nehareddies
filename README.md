@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.svg" width="100%" alt="your-username's enchanted profile"></p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="nehareddies's enchanted profile"></p>
 
 <p align="center">
 <b>Curious developer · Weaver of little web spells · Open source dreamer</b>
@@ -46,7 +46,7 @@ By day I tame bugs. By night I brew side projects under a very patient moon.<br>
 <p align="center"><img src="assets/h-visitors.svg" width="100%" alt="travellers who passed by"></p>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=your-username&label=travellers&color=8a4bb8&style=for-the-badge" alt="Profile views">
+<img src="https://komarev.com/ghpvc/?username=nehareddies&label=travellers&color=8a4bb8&style=for-the-badge" alt="Profile views">
 </p>
 
 <p align="center"><img src="assets/footer.svg" width="100%" alt="Thank you for visiting"></p>
