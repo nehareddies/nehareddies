@@ -1,0 +1,23 @@
+name: magic
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "30 18 * * *"   # midnight IST
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cast:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y fonts-dejavu-core && pip install pillow
+      - run: python3 make.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets
+          git diff --cached --quiet || (git commit -m "refresh the magic" && git push)
